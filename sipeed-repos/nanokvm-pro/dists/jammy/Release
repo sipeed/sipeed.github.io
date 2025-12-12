@@ -1,0 +1,19 @@
+Origin: NanoKVM-Pro-Repo
+Label: NanoKVM
+Codename: jammy
+Date: Fri, 12 Dec 2025 03:03:54 UTC
+Architectures: arm64
+Components: main
+Description: NanoKVM Pro repository
+MD5Sum:
+ c8e89c84788c1ec32ca32c6282d7efb5 1150 main/binary-arm64/Packages
+ 0d2d1f43caefdd9416c486c40ad668b7 551 main/binary-arm64/Packages.gz
+ d676fb15fd164ab4988d9326b2e33e8e 112 main/binary-arm64/Release
+SHA1:
+ 79aab030085310dfcd4422e418fc946814f332e4 1150 main/binary-arm64/Packages
+ 04a856669ef9dd267f8a9d31fad9e50fa1d32031 551 main/binary-arm64/Packages.gz
+ b33fba6139c418024d9d7f5c1bb94ba3f1af6dc8 112 main/binary-arm64/Release
+SHA256:
+ 1873d15d409550cf48bffe0ad47da48bb3f6aebc408f5550c20fe145d790c54f 1150 main/binary-arm64/Packages
+ 5d8d6b8611befe8b12246337fd363d95f1964f2449204c71fd2689276b888250 551 main/binary-arm64/Packages.gz
+ 469180d49e5d292cac921e9bdcb9c745fbac6e4a7fcd58e42c03d8bf00fe853d 112 main/binary-arm64/Release

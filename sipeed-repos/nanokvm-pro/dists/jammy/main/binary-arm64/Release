@@ -1,0 +1,5 @@
+Component: main
+Origin: NanoKVM-Pro-Repo
+Label: NanoKVM
+Architecture: arm64
+Description: NanoKVM Pro repository

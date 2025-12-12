@@ -1,0 +1,40 @@
+Package: kvmcomm
+Version: 1.2.6
+Architecture: arm64
+Maintainer: Sipeed <support@sipeed.com>
+Priority: optional
+Section: utils
+Filename: pool/main/k/kvmcomm/kvmcomm_1.2.6_arm64.deb
+Size: 4296964
+SHA256: 59a363ea0def8c34e5c29349fee7ff8570c96131e573dae439615717df6532b3
+SHA1: d2b1f9b2df4723e57a8fa8862c1a2b1d69b94e13
+MD5sum: 29c7b11aefbca3650e3e03085a27c019
+Description: kvmcomm
+Depends: arp-scan
+
+Package: nanokvm
+Version: 1.2.6
+Architecture: arm64
+Maintainer: Sipeed <support@sipeed.com>
+Priority: optional
+Section: utils
+Filename: pool/main/n/nanokvm/nanokvm_1.2.6_arm64.deb
+Size: 10729188
+SHA256: 1e3ac42f9aae20cb9ddd93caec8a0641d590243ca846351761a952fa1faf24a1
+SHA1: 3e4f29c2e5457779ef3eb4bbe259397a577d75ba
+MD5sum: bb4fb5aa8310689bb62010f06f5d0b65
+Description: nanokvm
+
+Package: pikvm
+Version: 1.2.6
+Architecture: arm64
+Maintainer: Sipeed <support@sipeed.com>
+Priority: optional
+Section: utils
+Filename: pool/main/p/pikvm/pikvm_1.2.6_arm64.deb
+Size: 3820844
+SHA256: 42a35fd6508dc9f4b1519cfb153de72c317ed8262b1bf39a99ddf44f69bcf841
+SHA1: 68fbfd08be5e2db372552ae12fe0a961e769c34e
+MD5sum: 648be711d1206df863ec23643fccdc35
+Description: PiKVM package
+

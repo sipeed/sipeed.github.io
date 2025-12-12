@@ -1,0 +1,6 @@
+Origin: NanoKVM-Pro-Repo
+Label: NanoKVM
+Codename: jammy
+Architectures: arm64
+Components: main
+Description: NanoKVM Pro repository
